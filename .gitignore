@@ -1,0 +1,14 @@
+# Built binaries
+goserver
+*.exe
+Docker-learning.git
+
+# Test/coverage output
+*.test
+*.out
+coverage.out
+
+# Editor/OS files
+.vscode/
+.idea/
+.DS_Store
