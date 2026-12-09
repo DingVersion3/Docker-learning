@@ -1,0 +1,13 @@
+services:
+  caddy1:
+    image: caddy
+    ports:
+      - "8881:80"
+    volumes:
+      - ./index1.html:/usr/share/caddy/index.html
+  caddy2:
+    image: caddy
+    ports:
+      - "8882:80"
+    volumes:
+      - ./index2.html:/usr/share/caddy/index.html
